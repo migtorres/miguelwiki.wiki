@@ -69,3 +69,5 @@ Other way of storing a block as an object.
 `bo = lambda { |param| puts "this is a #{param}"}
 bo.call 99
 this is a 99`
+
+`lambda { |param| ... }` can be `-> params { ... }`
