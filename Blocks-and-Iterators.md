@@ -7,10 +7,11 @@ Finds first element. Example:
 
 * .map/collect
 Takes each element and passes into block
-`["H","A","L"].map {|x| x.succ }#=> ["I","B","M"]
+
+`["H","A","L"].map {|x| x.succ }#=> ["I","B","M"]`
 
 * .with_index
-Adds index of array`
+Adds index of array
 
 * .inject
 Accumulate a value across members of a collection. 
