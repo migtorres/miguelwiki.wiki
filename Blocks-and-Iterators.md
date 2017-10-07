@@ -15,10 +15,15 @@ Adds index of array
 
 * .inject
 Accumulate a value across members of a collection. 
+
 1 - sum is set to inject's parameter and element is set to the first element of the collection. In subsequent times sum is set to the value of the previous call (e.g. 0+1=1).
+
 Value given is the value returned by the last call
+
 If no parameter is given it uses the first 2 elements of the collection.
+
 I can also use a method (e.g. :+) to apply to all values in a collection
+
 `[1,3,5,7].inject(0) {|sum,element| sum+element}
  => 16
 [1,3,5,7].inject(:+)
